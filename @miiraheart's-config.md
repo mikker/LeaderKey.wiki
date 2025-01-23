@@ -56,48 +56,47 @@ osascript -e 'do shell script "open \"raycast://extensions/eluce2/list-keyboard-
  
 and that's it, when I do `[leader][x]`, it opens LeaderKey settings and I can quickly add a new action. 
 
-I use it also to open Settings preferences like Displays, Keyboards, or trigger a script to use my iPad's screen. I use it to manage yabai and my skhdrc file.
+I use it also to open Settings preferences like Displays, Keyboards, arrange screens or trigger a script to use my iPad's screen. I use it to manage yabai and my skhdrc file.
 
 Here is my config file : 
 
 
 ```
 {
-  "type" : "group",
   "actions" : [
     {
       "type" : "application",
-      "value" : "/Applications/Ghostty.app",
-      "key" : "t"
+      "key" : "t",
+      "value" : "/Applications/Ghostty.app"
     },
     {
+      "type" : "group",
       "key" : "b",
       "actions" : [
         {
           "value" : "/Applications/Brave Browser.app",
-          "type" : "application",
-          "key" : "b"
+          "key" : "b",
+          "type" : "application"
         },
         {
-          "value" : "raycast://extensions/ron-myers/brave/new-tab",
           "key" : "n",
+          "value" : "raycast://extensions/ron-myers/brave/new-tab",
           "type" : "url"
         },
         {
+          "key" : "t",
           "type" : "url",
-          "value" : "raycast://extensions/ron-myers/brave/search-tab",
-          "key" : "t"
+          "value" : "raycast://extensions/ron-myers/brave/search-tab"
         },
         {
           "type" : "url",
           "key" : "h",
           "value" : "raycast://extensions/ron-myers/brave/search-history"
         }
-      ],
-      "type" : "group"
+      ]
     },
     {
-      "key" : "v",
+      "type" : "group",
       "actions" : [
         {
           "type" : "application",
@@ -105,19 +104,21 @@ Here is my config file :
           "key" : "o"
         },
         {
+          "key" : "k",
           "value" : "/Applications/keymapp.app",
-          "type" : "application",
-          "key" : "k"
+          "type" : "application"
         }
       ],
-      "type" : "group"
+      "key" : "v"
     },
     {
+      "key" : "a",
+      "type" : "group",
       "actions" : [
         {
-          "key" : "f",
           "type" : "application",
-          "value" : "/System/Library/CoreServices/Finder.app"
+          "value" : "/System/Library/CoreServices/Finder.app",
+          "key" : "f"
         },
         {
           "value" : "/System/Applications/App Store.app",
@@ -125,14 +126,14 @@ Here is my config file :
           "key" : "a"
         },
         {
-          "value" : "/Applications/Bitwarden.app",
           "type" : "application",
-          "key" : "b"
+          "key" : "b",
+          "value" : "/Applications/Bitwarden.app"
         },
         {
+          "value" : "/Applications/Setapp/Calendars.app",
           "key" : "c",
-          "type" : "application",
-          "value" : "/Applications/Setapp/Calendars.app"
+          "type" : "application"
         },
         {
           "type" : "application",
@@ -141,23 +142,23 @@ Here is my config file :
         },
         {
           "key" : "d",
-          "value" : "/Applications/Discord.app",
-          "type" : "application"
-        },
-        {
-          "value" : "/System/Applications/Messages.app",
-          "key" : "i",
-          "type" : "application"
-        },
-        {
-          "key" : "n",
           "type" : "application",
+          "value" : "/Applications/Discord.app"
+        },
+        {
+          "type" : "application",
+          "value" : "/System/Applications/Messages.app",
+          "key" : "i"
+        },
+        {
+          "type" : "application",
+          "key" : "n",
           "value" : "/Applications/Notion.app"
         },
         {
-          "key" : "m",
+          "type" : "application",
           "value" : "/Applications/Proton Mail.app",
-          "type" : "application"
+          "key" : "m"
         },
         {
           "type" : "application",
@@ -165,51 +166,50 @@ Here is my config file :
           "key" : "v"
         },
         {
-          "key" : "t",
+          "type" : "application",
           "value" : "/Applications/Setapp/TypingMind.app",
-          "type" : "application"
+          "key" : "t"
         },
         {
-          "key" : "s",
           "actions" : [
             {
-              "key" : "a",
               "type" : "application",
-              "value" : "/Applications/Setapp.app"
+              "value" : "/Applications/Setapp.app",
+              "key" : "a"
             },
             {
               "type" : "application",
-              "key" : "s",
-              "value" : "/Applications/Spotify.app"
+              "value" : "/Applications/Spotify.app",
+              "key" : "s"
             },
             {
-              "key" : "t",
               "value" : "/Applications/Setapp/Session.app",
+              "key" : "t",
               "type" : "application"
             }
           ],
+          "key" : "s",
           "type" : "group"
         },
         {
-          "key" : "r",
           "type" : "application",
-          "value" : "/Applications/Raycast.app"
+          "value" : "/Applications/Raycast.app",
+          "key" : "r"
         },
         {
+          "key" : "k",
           "value" : "/Applications/Keyboard Maestro.app",
-          "type" : "application",
-          "key" : "k"
+          "type" : "application"
         },
         {
           "type" : "application",
-          "key" : "x",
-          "value" : "/Applications/Visual Studio Code.app"
+          "value" : "/Applications/Visual Studio Code.app",
+          "key" : "x"
         }
-      ],
-      "key" : "a",
-      "type" : "group"
+      ]
     },
     {
+      "type" : "group",
       "actions" : [
         {
           "value" : "raycast://extensions/raycast/navigation/switch-windows",
@@ -218,49 +218,54 @@ Here is my config file :
         },
         {
           "type" : "url",
-          "value" : "raycast://extensions/mackopes/quit-applications/index",
-          "key" : "q"
+          "key" : "q",
+          "value" : "raycast://extensions/mackopes/quit-applications/index"
         },
         {
+          "type" : "url",
           "key" : "a",
-          "value" : "raycast://extensions/raycast/system/toggle-system-appearance",
-          "type" : "url"
+          "value" : "raycast://extensions/raycast/system/toggle-system-appearance"
         },
         {
-          "type" : "application",
           "key" : "m",
+          "type" : "application",
           "value" : "/System/Applications/Mission Control.app"
         },
         {
-          "value" : "/System/Applications/System Settings.app",
           "key" : "x",
-          "type" : "application"
+          "type" : "application",
+          "value" : "/System/Applications/System Settings.app"
+        },
+        {
+          "key" : "d",
+          "type" : "command",
+          "value" : "open x-apple.systempreferences:com.apple.Displays-Settings.extension"
+        },
+        {
+          "type" : "url",
+          "value" : "raycast://script-commands/toggle-ipad-screen",
+          "key" : "e"
         },
         {
           "type" : "command",
-          "value" : "open x-apple.systempreferences:com.apple.Displays-Settings.extension",
-          "key" : "d"
-        },
-        {
-          "key" : "e",
-          "value" : "raycast://script-commands/toggle-ipad-screen",
-          "type" : "url"
-        },
-        {
-          "value" : "open \"x-apple.systempreferences:com.apple.preference.keyboard?Shortcuts\"",
           "key" : "k",
-          "type" : "command"
+          "value" : "open \"x-apple.systempreferences:com.apple.preference.keyboard?Shortcuts\""
+        },
+        {
+          "key" : "s",
+          "type" : "command",
+          "value" : "open \"x-apple.systempreferences:com.apple.Displays-Settings.extension?arrangementSection\""
         }
       ],
-      "type" : "group",
       "key" : "s"
     },
     {
+      "type" : "group",
       "actions" : [
         {
+          "key" : "l",
           "type" : "url",
-          "value" : "raycast://extensions/HelloImSteven/keyboard-shortcut-sequences/run-shortcut-sequence?arguments=%7B%22sequenceName%22%3A%221piece%20-%20Window%20List%22%7D",
-          "key" : "l"
+          "value" : "raycast://extensions/HelloImSteven/keyboard-shortcut-sequences/run-shortcut-sequence?arguments=%7B%22sequenceName%22%3A%221piece%20-%20Window%20List%22%7D"
         },
         {
           "value" : "raycast://extensions/HelloImSteven/keyboard-shortcut-sequences/run-shortcut-sequence?arguments=%7B%22sequenceName%22%3A%221piece%20-%20Desktop%20Windows%20list%22%7D",
@@ -268,59 +273,58 @@ Here is my config file :
           "type" : "url"
         },
         {
-          "type" : "url",
+          "value" : "raycast://extensions/HelloImSteven/keyboard-shortcut-sequences/run-shortcut-sequence?arguments=%7B%22sequenceName%22%3A%221piece%20-%20Window%20Manager%20Menu%22%7D",
           "key" : "m",
-          "value" : "raycast://extensions/HelloImSteven/keyboard-shortcut-sequences/run-shortcut-sequence?arguments=%7B%22sequenceName%22%3A%221piece%20-%20Window%20Manager%20Menu%22%7D"
+          "type" : "url"
         }
       ],
-      "key" : "w",
-      "type" : "group"
+      "key" : "w"
     },
     {
-      "key" : "o",
       "type" : "group",
+      "key" : "o",
       "actions" : [
         {
           "type" : "folder",
-          "value" : "/Users/miira/Documents",
+          "value" : "/Users/kbs/Documents",
           "key" : "d"
         },
         {
+          "value" : "/Users/kbs/Downloads",
           "type" : "folder",
-          "value" : "/Users/miira/Downloads",
           "key" : "w"
         },
         {
-          "key" : "k",
           "type" : "folder",
-          "value" : "/Users/miira/Desktop"
+          "value" : "/Users/kbs/Desktop",
+          "key" : "k"
         },
         {
-          "value" : "/Applications",
           "key" : "a",
+          "value" : "/Applications",
           "type" : "folder"
         },
         {
+          "key" : "c",
           "type" : "folder",
-          "value" : "/Users/miira/.config",
-          "key" : "c"
+          "value" : "/Users/kbs/.config"
         },
         {
+          "value" : "/Users/kbs",
           "type" : "folder",
-          "value" : "/Users/miira",
           "key" : "h"
         },
         {
-          "key" : "s",
           "type" : "url",
+          "key" : "s",
           "value" : "raycast://extensions/asubbotin/shell/index?arguments=%7B%22command%22%3A%22vim%20%7E%2F.config%2Fskhd%2Fskhdrc%22%7D"
         }
       ]
     },
     {
+      "type" : "url",
       "value" : "raycast://extensions/krzysztoff1/yabai/focus-space?arguments=%7B%22spaceIndex%22%3A%221%22%7D",
-      "key" : "1",
-      "type" : "url"
+      "key" : "1"
     },
     {
       "value" : "raycast://extensions/krzysztoff1/yabai/focus-space?arguments=%7B%22spaceIndex%22%3A%222%22%7D",
@@ -328,29 +332,29 @@ Here is my config file :
       "type" : "url"
     },
     {
-      "value" : "raycast://extensions/krzysztoff1/yabai/focus-space?arguments=%7B%22spaceIndex%22%3A%223%22%7D",
       "type" : "url",
+      "value" : "raycast://extensions/krzysztoff1/yabai/focus-space?arguments=%7B%22spaceIndex%22%3A%223%22%7D",
       "key" : "3"
     },
     {
-      "type" : "url",
+      "key" : "4",
       "value" : "raycast://extensions/krzysztoff1/yabai/focus-space?arguments=%7B%22spaceIndex%22%3A%224%22%7D",
-      "key" : "4"
+      "type" : "url"
     },
     {
-      "value" : "raycast://extensions/krzysztoff1/yabai/focus-space?arguments=%7B%22spaceIndex%22%3A%225%22%7D",
+      "key" : "5",
       "type" : "url",
-      "key" : "5"
+      "value" : "raycast://extensions/krzysztoff1/yabai/focus-space?arguments=%7B%22spaceIndex%22%3A%225%22%7D"
     },
     {
+      "type" : "url",
       "value" : "raycast://extensions/krzysztoff1/yabai/focus-space?arguments=%7B%22spaceIndex%22%3A%226%22%7D",
-      "type" : "url",
       "key" : "6"
     },
     {
+      "value" : "raycast://extensions/krzysztoff1/yabai/windows-list-current-space",
       "type" : "url",
-      "key" : "l",
-      "value" : "raycast://extensions/krzysztoff1/yabai/windows-list-current-space"
+      "key" : "l"
     },
     {
       "type" : "url",
@@ -358,26 +362,27 @@ Here is my config file :
       "key" : "c"
     },
     {
-      "value" : "raycast://extensions/krzysztoff1/yabai/destroy-space",
       "key" : "d",
-      "type" : "url"
+      "type" : "url",
+      "value" : "raycast://extensions/krzysztoff1/yabai/destroy-space"
     },
     {
-      "key" : "x",
       "type" : "url",
+      "key" : "x",
       "value" : "raycast://script-commands/show-leaderkey-settings"
     },
     {
-      "key" : "y",
-      "type" : "group",
       "actions" : [
         {
+          "value" : "raycast://extensions/HelloImSteven/keyboard-shortcut-sequences/run-shortcut-sequence?arguments=%7B%22sequenceName%22%3A%22Enable%20Stackline%22%7D",
           "key" : "s",
-          "type" : "url",
-          "value" : "raycast://extensions/HelloImSteven/keyboard-shortcut-sequences/run-shortcut-sequence?arguments=%7B%22sequenceName%22%3A%22Enable%20Stackline%22%7D"
+          "type" : "url"
         }
-      ]
+      ],
+      "type" : "group",
+      "key" : "y"
     }
-  ]
+  ],
+  "type" : "group"
 }
 ```
