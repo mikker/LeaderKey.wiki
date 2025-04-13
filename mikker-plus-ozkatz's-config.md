@@ -9,7 +9,9 @@ I use left + right shift to replace caps lock for [superkey](https://superkey.ap
         {
             "from": {
                 "key_code": "left_command",
-                "modifiers": { "mandatory": ["right_command"] }
+                "modifiers": { "mandatory": ["right_command"],
+                "optional": ["caps_lock"]
+            }
             },
             "to": [
                 {
@@ -22,7 +24,9 @@ I use left + right shift to replace caps lock for [superkey](https://superkey.ap
         {
             "from": {
                 "key_code": "right_command",
-                "modifiers": { "mandatory": ["left_command"] }
+                "modifiers": { "mandatory": ["left_command"],
+                "optional": ["caps_lock"]
+            }
             },
             "to": [
                 {
