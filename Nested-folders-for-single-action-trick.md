@@ -13,6 +13,9 @@ This way, I can use `LK` → `o` → `sh` for shortcuts, and `LK` → `o` → `s
 ### Case 2
 
 Another application of this concept is to prevent accidental triggers. Some of my actions on the same layer have very nearby key bindings like `o` vs `p`, or two actions are both `d` but take a different path. In these cases it's possible to trigger the wrong action unintentionally. 
-This can be mitigated by layering folders for a single action, making it a two or three letter shortcut instead of just one. Or, you can make the enter/return key `⏎` the binding key for every action, and nest them in a folder with the desired letter, so that the shortcuts stay the same but hitting "enter" is required to trigger the action. 
+
+This can be mitigated by layering folders for a single action, making it a two or three letter shortcut instead of just one. 
+
+Or, you can make the enter/return key `⏎` the binding key for every action, and nest them in a folder with the desired letter, so that the shortcuts stay the same but hitting "enter" is required to trigger the action. 
 
 Nothing super ground-breaking, but still some cool tips I'd thought I'd share for anyone facing the similar issues :)
