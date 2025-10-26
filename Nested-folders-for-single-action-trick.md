@@ -1,4 +1,4 @@
-Just some tips on how to utilize nesting a single action within multiple layers/folders to solve some issues I had!
+Hey there! Just some tips on how to utilize nesting a single action within multiple layers/folders to solve some issues I had!
 
 ### Case 1
 
